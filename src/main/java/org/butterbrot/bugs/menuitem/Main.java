@@ -6,6 +6,7 @@ import javax.swing.JMenuItem;
 import javax.swing.JPanel;
 import javax.swing.JPopupMenu;
 import javax.swing.KeyStroke;
+import javax.swing.SwingConstants;
 import javax.swing.UIManager;
 import javax.swing.UnsupportedLookAndFeelException;
 import java.awt.Color;
@@ -47,6 +48,9 @@ public class Main extends JFrame implements MouseListener, ActionListener {
 		menuItem.setMnemonic(KeyEvent.VK_I);
 		menuItem.addActionListener(this);
 		menuItem.setAccelerator(KeyStroke.getKeyStroke(KeyEvent.VK_I, 0));
+		menuItem.setHorizontalAlignment(SwingConstants.LEFT);
+		menuItem.setHorizontalTextPosition(SwingConstants.RIGHT);
+		menuItem.setIconTextGap(4);
 
 		popupMenu.add(menuItem);
 		popupMenu.show(component, e.getX(), e.getY());
